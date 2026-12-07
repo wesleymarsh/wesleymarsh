@@ -25,7 +25,7 @@ Check out the [trailer](https://www.youtube.com/watch?v=01fFzvm0tR4) for more in
 
 
 ### Dungeon Forge
-A grid-based procedural dungeon generator plugin for Unreal Engine 5.4.4, designed to be modular and easy for developers with no C++ experience to use through Blueprints. 
+A grid-based procedural dungeon generation plugin for Unreal Engine 5.4.4, designed to be modular and easy for developers with no programming experience to use through Blueprints. 
 
 The generator uses deterministic RNG, allowing for randomized and set seeds, and can generate dungeons both in-editor and during runtime. Branches can use a different room pool to the main path, and props can be spawned in rooms.
 
