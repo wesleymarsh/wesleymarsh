@@ -1,13 +1,12 @@
 ## Hello hello! 👋
 I'm a Games Programmer based in Sydney, Australia. I've been passionate about games and programming my whole life, with 6+ years of programming experience. I enjoy writing modular and extensible code to make my life, and the lives of the people I'm working with, easier.
 
-### Languages and Tools
-- ***C++, Blueprints***
-- ***Unreal Engine 5***
-- ***Rider, Visual Studio***
-- ***Git, Perforce***
-- C#, Lua
-- Unity
+##### Languages
+[![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white&style=for-the-badge)](#) [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white&style=for-the-badge)](#) [![Lua](https://img.shields.io/badge/Lua-%232C2D72.svg?logo=lua&logoColor=white&style=for-the-badge)](#)
+##### Engines
+[![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-%23313131.svg?logo=unrealengine&logoColor=white&style=for-the-badge)](#) [![Unity](https://img.shields.io/badge/Unity-%23000000.svg?logo=unity&logoColor=white&style=for-the-badge)](#)
+##### Tools
+[![Rider](https://img.shields.io/badge/Rider-000?logo=rider&logoColor=fff&style=for-the-badge)](#) [![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white&style=for-the-badge)](#) [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=for-the-badge)](#) [![Perforce](https://img.shields.io/badge/Perforce-404040?logo=perforce&logoColor=fff&style=for-the-badge)](#)
 
 
 ## I'm currently working on...
